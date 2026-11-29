@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "veritas-hallucination"
+version = "0.1.0"
+description = "Dual-route hallucination mitigation with Chain-of-Note, CAD, HHEM/DeBERTa NLI, FEWL, CoVe, and RARR repair"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.4.0",
+    "transformers>=4.51.0",
+    "accelerate>=0.34.0",
+    "bitsandbytes>=0.43.0",
+    "sentence-transformers>=3.0.0",
+    "sentencepiece>=0.2.0",
+    "protobuf>=4.25.0",
+    "rank-bm25>=0.2.2",
+    "scikit-learn>=1.5.0",
+    "datasets>=2.20.0",
+    "gradio>=4.40.0",
+    "pandas>=2.2.0",
+    "scipy>=1.13.0",
+    "pyyaml>=6.0.1",
+    "tqdm>=4.66.0",
+    "joblib>=1.3.0",
+    "numpy>=1.26.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[tool.setuptools.packages.find]
+include = ["veritas*", "data*", "eval*", "demo*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]

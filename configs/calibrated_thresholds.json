@@ -1,0 +1,13 @@
+{
+  "verification": {
+    "rag_risk_weights": {
+      "hhem_risk": 0.425,
+      "contradiction": 0.425,
+      "uncited_penalty": 0.15
+    }
+  },
+  "fewl": {
+    "score_threshold": 0.1912260285761235,
+    "risk_slope": 15.0
+  }
+}

@@ -1,0 +1,32 @@
+# Byte-compiled / packaging / test caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.installed.cfg
+*.egg
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments & secrets
+.venv/
+venv/
+env/
+.env
+*.pem
+*.key
+
+# Office temporary lock files & OS artifacts
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Temporary visual QA exports
+reports/slide_previews/

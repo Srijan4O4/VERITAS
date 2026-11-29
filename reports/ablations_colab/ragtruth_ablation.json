@@ -1,0 +1,51 @@
+{
+  "n_test": 60,
+  "by_layer": {
+    "L0": {
+      "scored_samples": 60.0,
+      "detection_auroc": 0.5640000000000001,
+      "detection_f1": 0.8888888888888888,
+      "detection_ece": 0.5159200840634366,
+      "mean_post_mitigation_risk": 0.0,
+      "abstain_rate": 0.0,
+      "repair_rate": 0.0
+    },
+    "L1": {
+      "scored_samples": 60.0,
+      "detection_auroc": 0.5640000000000001,
+      "detection_f1": 0.8888888888888888,
+      "detection_ece": 0.5159200840634366,
+      "mean_post_mitigation_risk": 0.05,
+      "abstain_rate": 0.05,
+      "repair_rate": 0.0
+    },
+    "L2": {
+      "scored_samples": 60.0,
+      "detection_auroc": 0.5640000000000001,
+      "detection_f1": 0.8888888888888888,
+      "detection_ece": 0.5159200840634366,
+      "mean_post_mitigation_risk": 0.016666666666666666,
+      "abstain_rate": 0.016666666666666666,
+      "repair_rate": 0.0
+    },
+    "L3": {
+      "scored_samples": 60.0,
+      "detection_auroc": 0.5640000000000001,
+      "detection_f1": 0.8888888888888888,
+      "detection_ece": 0.5159200840634366,
+      "mean_post_mitigation_risk": 0.366366019736209,
+      "abstain_rate": 0.7,
+      "repair_rate": 0.0
+    },
+    "L4": {
+      "scored_samples": 60.0,
+      "detection_auroc": 0.5640000000000001,
+      "detection_f1": 0.8888888888888888,
+      "detection_ece": 0.5159200840634366,
+      "mean_post_mitigation_risk": 0.6771565358279774,
+      "abstain_rate": 0.6333333333333333,
+      "repair_rate": 0.21666666666666667
+    }
+  },
+  "paired_deltas": {}
+}
